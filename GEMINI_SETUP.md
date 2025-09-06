@@ -107,3 +107,5 @@ pip install google-generativeai
 ## 🎉 **You're All Set!**
 
 Your FAQ chatbot now uses Gemini for embeddings and will work without OpenAI API quota issues!
+
+

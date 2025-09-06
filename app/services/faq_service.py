@@ -83,10 +83,11 @@ class FAQService:
             
             cursor = self.collection.aggregate(pipeline)
             faqs = []
+            print("cursor",cursor)
             async for document in cursor:
                 faq = FAQ(**document)
                 faqs.append(faq)
-            
+            print('faqs',faqs)
             return faqs
             
         except Exception as e:

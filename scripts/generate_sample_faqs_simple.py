@@ -127,58 +127,58 @@ SAMPLE_FAQS = [
     },
     
     # Account and Security
-    {
-        "question": "How do I change my Amazon password?",
-        "answer": "To change your password, go to 'Your Account' > 'Login & security' > 'Password' > 'Edit'. You'll need to enter your current password and then create a new one. Make sure your new password is strong and unique. You can also enable two-factor authentication for additional security."
-    },
-    {
-        "question": "What should I do if my account is hacked?",
-        "answer": "If you suspect your account is compromised, immediately change your password, enable two-factor authentication, check your order history for unauthorized purchases, and review your payment methods. Contact Amazon customer service immediately if you see suspicious activity. You can also report security issues through your account settings."
-    },
-    {
-        "question": "How do I enable two-factor authentication?",
-        "answer": "To enable two-factor authentication, go to 'Your Account' > 'Login & security' > 'Two-Step Verification (2SV) settings' > 'Edit'. You can choose between SMS text messages, authenticator apps, or security keys. This adds an extra layer of security to your account."
-    },
-    {
-        "question": "Can I have multiple Amazon accounts?",
-        "answer": "Yes, you can have multiple Amazon accounts with different email addresses. This is useful for separating personal and business purchases, or for family members who want their own accounts. Each account will have its own order history, Prime membership, and payment methods."
-    },
+    # {
+    #     "question": "How do I change my Amazon password?",
+    #     "answer": "To change your password, go to 'Your Account' > 'Login & security' > 'Password' > 'Edit'. You'll need to enter your current password and then create a new one. Make sure your new password is strong and unique. You can also enable two-factor authentication for additional security."
+    # },
+    # {
+    #     "question": "What should I do if my account is hacked?",
+    #     "answer": "If you suspect your account is compromised, immediately change your password, enable two-factor authentication, check your order history for unauthorized purchases, and review your payment methods. Contact Amazon customer service immediately if you see suspicious activity. You can also report security issues through your account settings."
+    # },
+    # {
+    #     "question": "How do I enable two-factor authentication?",
+    #     "answer": "To enable two-factor authentication, go to 'Your Account' > 'Login & security' > 'Two-Step Verification (2SV) settings' > 'Edit'. You can choose between SMS text messages, authenticator apps, or security keys. This adds an extra layer of security to your account."
+    # },
+    # {
+    #     "question": "Can I have multiple Amazon accounts?",
+    #     "answer": "Yes, you can have multiple Amazon accounts with different email addresses. This is useful for separating personal and business purchases, or for family members who want their own accounts. Each account will have its own order history, Prime membership, and payment methods."
+    # },
     
-    # Gift Cards and Promotions
-    {
-        "question": "How do Amazon gift cards work?",
-        "answer": "Amazon gift cards can be purchased online or at retail stores and redeemed on Amazon.com. They never expire and can be used for any purchase. You can apply multiple gift cards to a single order, and any unused balance remains on the card for future use. Gift cards are a great way to give someone the freedom to choose their own gift."
-    },
-    {
-        "question": "How do I use a promotional code?",
-        "answer": "To use a promotional code, enter it in the 'Gift cards & promotional codes' field during checkout, before clicking 'Place your order'. The discount will be applied to your order total. Make sure the code is valid and hasn't expired. Some codes have restrictions on eligible items or minimum purchase amounts."
-    },
-    {
-        "question": "What are Lightning Deals?",
-        "answer": "Lightning Deals are limited-time offers on Amazon with significant discounts. They have a limited quantity and time limit, often selling out quickly. Prime members get early access to Lightning Deals. You can find them on the 'Today's Deals' page or through the Amazon mobile app. Act fast as these deals are truly limited-time offers."
-    },
-    {
-        "question": "How do I check my gift card balance?",
-        "answer": "To check your gift card balance, go to 'Your Account' > 'Gift cards' > 'View balance and activity'. You can also check the balance by going to 'Your Account' > 'Payment options' > 'Amazon.com Gift Cards'. The balance will be automatically applied to your next purchase."
-    },
+    # # Gift Cards and Promotions
+    # {
+    #     "question": "How do Amazon gift cards work?",
+    #     "answer": "Amazon gift cards can be purchased online or at retail stores and redeemed on Amazon.com. They never expire and can be used for any purchase. You can apply multiple gift cards to a single order, and any unused balance remains on the card for future use. Gift cards are a great way to give someone the freedom to choose their own gift."
+    # },
+    # {
+    #     "question": "How do I use a promotional code?",
+    #     "answer": "To use a promotional code, enter it in the 'Gift cards & promotional codes' field during checkout, before clicking 'Place your order'. The discount will be applied to your order total. Make sure the code is valid and hasn't expired. Some codes have restrictions on eligible items or minimum purchase amounts."
+    # },
+    # {
+    #     "question": "What are Lightning Deals?",
+    #     "answer": "Lightning Deals are limited-time offers on Amazon with significant discounts. They have a limited quantity and time limit, often selling out quickly. Prime members get early access to Lightning Deals. You can find them on the 'Today's Deals' page or through the Amazon mobile app. Act fast as these deals are truly limited-time offers."
+    # },
+    # {
+    #     "question": "How do I check my gift card balance?",
+    #     "answer": "To check your gift card balance, go to 'Your Account' > 'Gift cards' > 'View balance and activity'. You can also check the balance by going to 'Your Account' > 'Payment options' > 'Amazon.com Gift Cards'. The balance will be automatically applied to your next purchase."
+    # },
     
-    # Customer Service
-    {
-        "question": "How do I contact Amazon customer service?",
-        "answer": "You can contact Amazon customer service through multiple channels: online chat, phone (1-888-280-4331), email, or social media. The fastest way is usually through the 'Help' section in your account or the Amazon mobile app. You can also get help with specific orders by going to 'Your Orders' and selecting 'Get help with this order'."
-    },
-    {
-        "question": "What are Amazon's customer service hours?",
-        "answer": "Amazon customer service is available 24/7 through online chat and email. Phone support is available 24/7 as well. You can get help anytime, day or night. For urgent issues with orders, the online chat and phone support are typically the fastest options."
-    },
-    {
-        "question": "How do I report a problem with an order?",
-        "answer": "To report a problem with an order, go to 'Your Orders', find the specific order, and click 'Get help with this order'. Choose the type of problem (damaged item, wrong item, late delivery, etc.) and follow the prompts. You can also contact customer service directly for complex issues."
-    },
-    {
-        "question": "What is Amazon's A-to-Z Guarantee?",
-        "answer": "Amazon's A-to-Z Guarantee protects you when buying items from third-party sellers on Amazon. It covers items that arrive late, are damaged, or don't match the description. If you can't resolve an issue with the seller, Amazon will step in and may provide a refund or replacement. This guarantee applies to most marketplace purchases."
-    }
+    # # Customer Service
+    # {
+    #     "question": "How do I contact Amazon customer service?",
+    #     "answer": "You can contact Amazon customer service through multiple channels: online chat, phone (1-888-280-4331), email, or social media. The fastest way is usually through the 'Help' section in your account or the Amazon mobile app. You can also get help with specific orders by going to 'Your Orders' and selecting 'Get help with this order'."
+    # },
+    # {
+    #     "question": "What are Amazon's customer service hours?",
+    #     "answer": "Amazon customer service is available 24/7 through online chat and email. Phone support is available 24/7 as well. You can get help anytime, day or night. For urgent issues with orders, the online chat and phone support are typically the fastest options."
+    # },
+    # {
+    #     "question": "How do I report a problem with an order?",
+    #     "answer": "To report a problem with an order, go to 'Your Orders', find the specific order, and click 'Get help with this order'. Choose the type of problem (damaged item, wrong item, late delivery, etc.) and follow the prompts. You can also contact customer service directly for complex issues."
+    # },
+    # {
+    #     "question": "What is Amazon's A-to-Z Guarantee?",
+    #     "answer": "Amazon's A-to-Z Guarantee protects you when buying items from third-party sellers on Amazon. It covers items that arrive late, are damaged, or don't match the description. If you can't resolve an issue with the seller, Amazon will step in and may provide a refund or replacement. This guarantee applies to most marketplace purchases."
+    # }
 ]
 
 async def generate_sample_faqs():

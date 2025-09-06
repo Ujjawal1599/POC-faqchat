@@ -66,6 +66,7 @@ Instructions:
                 # Gemini response generation
                 prompt = f"{system_prompt}\n\nUser Question: {user_query}"
                 response = self.model.generate_content(prompt)
+                print("response",response)
                 return response.text
             else:
                 # OpenAI response generation
